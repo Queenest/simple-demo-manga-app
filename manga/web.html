@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="bootstrap-5.3.3-examples\assets\js\color-modes.js"> </script>
+    <style>
+        .bd-placeholder-img {
+          font-size: 1.125rem;
+          text-anchor: middle;
+          -webkit-user-select: none;
+          -moz-user-select: none;
+          user-select: none;
+        }
+  
+        @media (min-width: 768px) {
+          .bd-placeholder-img-lg {
+            font-size: 3.5rem;
+          }
+        }
+  
+        .b-example-divider {
+          width: 100%;
+          height: 3rem;
+          background-color: rgba(0, 0, 0, .1);
+          border: solid rgba(0, 0, 0, .15);
+          border-width: 1px 0;
+          box-shadow: inset 0 .5em 1.5em rgba(0, 0, 0, .1), inset 0 .125em .5em rgba(0, 0, 0, .15);
+        }
+  
+        .b-example-vr {
+          flex-shrink: 0;
+          width: 1.5rem;
+          height: 100vh;
+        }
+  
+        .bi {
+          vertical-align: -.125em;
+          fill: currentColor;
+        }
+  
+        .nav-scroller {
+          position: relative;
+          z-index: 2;
+          height: 2.75rem;
+          overflow-y: hidden;
+        }
+  
+        .nav-scroller .nav {
+          display: flex;
+          flex-wrap: nowrap;
+          padding-bottom: 1rem;
+          margin-top: -1px;
+          overflow-x: auto;
+          text-align: center;
+          white-space: nowrap;
+          -webkit-overflow-scrolling: touch;
+        }
+  
+        .btn-bd-primary {
+          --bd-violet-bg: #712cf9;
+          --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+  
+          --bs-btn-font-weight: 600;
+          --bs-btn-color: var(--bs-white);
+          --bs-btn-bg: var(--bd-violet-bg);
+          --bs-btn-border-color: var(--bd-violet-bg);
+          --bs-btn-hover-color: var(--bs-white);
+          --bs-btn-hover-bg: #6528e0;
+          --bs-btn-hover-border-color: #6528e0;
+          --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+          --bs-btn-active-color: var(--bs-btn-hover-color);
+          --bs-btn-active-bg: #5a23c8;
+          --bs-btn-active-border-color: #5a23c8;
+        }
+  
+        .bd-mode-toggle {
+          z-index: 1500;
+        }
+  
+        .bd-mode-toggle .dropdown-menu .active .bi {
+          display: block !important;
+        }
+      </style>
+      <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/carousel/">
+  
+    <link rel="stylesheet" href="bootstrap-5.3.3-examples/carousel/carousel.css">
+    <link rel="stylesheet" href="bootstrap-5.3.3-examples/carousel/carousel.css">
+    <link rel="stylesheet" href="bootstrap-5.3.3-examples\assets\dist\css\bootstrap.min.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MangaFreak</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+</head>
+<body style="
+background: linear-gradient(to bottom, #000000 0%, #990000 100%);">
+    <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+        <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+          <svg class="bi me-2" width="40" height="32"><use xlink:href="#bootstrap"></use></svg>
+          <span  style="
+            
+ 
+            
+          font-family: Arial, Helvetica, sans-serif; 
+          background: linear-gradient(to right, #f32170, 
+                  #2108ff, #285046, #eedd44); 
+          -webkit-text-fill-color: transparent; 
+          -webkit-background-clip: text; " class="fs-4">MangaFreak</span>
+        </a>
+  
+        <ul  class="nav nav-pills">
+          <li  class="nav-item"><a href="#" style="background-color:#990000;" class="nav-link active" aria-current="page">Home</a></li>
+          <li class="nav-item"><a href="about.html" style="color: #d81b15; text-shadow: 1px 1px 2px rgb(73, 69, 69);" class="nav-link">About</a></li>
+          <li class="nav-item"><a style="color: #d81b15; text-shadow: 1px 1px 2px rgb(73, 69, 69);" href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-item"><a style="color: #d81b15; text-shadow: 1px 1px 2px rgb(73, 69, 69);" href="signin.html" class="nav-link">Sign in</a></li>
+         
+        </ul>
+      </header>
+      <div id="myCarousel" class="carousel slide mb-6" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img class="bd-placeholder-img" width="100%" height="100%" src="Solo_Leveling_Arise_Website_Feature-1-1.webp" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="var(--bs-secondary-color)"/></img>
+            <div class="container">
+              <div class="carousel-caption text-start">
+                <h1 style="color: rgb(132, 134, 240); text-shadow: 2px 2px 2px black;">Solo Levelling</h1>
+                <p class="opacity-75" style="font-weight: bold; color: rgb(132, 134, 240); text-shadow: 2px 2px 2px black;";">In a world where hunters — human warriors who possess supernatural abilities — must battle deadly monsters to protect mankind from certain annihilation, a notoriously weak hunter named Sung Jinwoo finds himself in a seemingly endless struggle for survival.</p>
+                <p><a class="btn btn-lg btn-primary" href="#">Read Now</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img class="bd-placeholder-img" width="100%" height="100%" src="oore.avif" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="var(--bs-secondary-color)"/></img>
+            <div class="container">
+              <div class="carousel-caption">
+                <h1 style="color:rgb(100, 4, 87) ; text-shadow: 1px 1px 2px rgb(26, 1, 26);">Your Throne Is A Villainess Story </h1>
+                <p style="color: rgb(202, 179, 197); text-shadow: 2px 2px 2px black;">A ruthless noble who dreams of becoming the princess of Vasilios Empire and will do whatever it takes to make that happen. When the Crown Prince becomes engaged to the kindhearted and naive Psyche Callista, Medea plots her demise and ultimately switches bodies with the girl, in hopes of claiming the throne through her.</p>
+                <p><a  style=" background: linear-gradient(to right, #cbd1d4, 
+                  #79076f,#00000093 ); border: none; box-shadow: 2px 2px 2px black;" class="btn btn-lg btn-primary" class="btn btn-lg btn-primary" href="#">Read more</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img class="bd-placeholder-img" width="100%" height="100%" src="rep.avif" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="var(--bs-secondary-color)"/></img>
+            <div class="container">
+              <div class="carousel-caption text-end">
+                <h1  style="color: rgb(3, 19, 32); text-shadow: 2px 2px 5px rgb(61, 2, 2);" >Villains Are Destined To Die </h1>
+                <p style="color: rgb(0, 0, 0); text-shadow: 1px 1px 2px rgb(119, 89, 6);"> The series begins after a university student wakes up in the world of the otome game she had been playing. However, she's hardly the heroine of the story. Instead, she's been reborn as Penelope Eckhart, the villainess of the game who suffers a tragic fate by the end. </p>
+                <p><a style=" background: linear-gradient(to right, #a50404, 
+                  #f3ef04,#07000093 ); border: none; box-shadow: 2px 2px 2px black;" class="btn btn-lg btn-primary" href="#">Subscribe To Read More</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    
+    
+      <!-- Marketing messaging and featurettes
+      ================================================== -->
+      <!-- Wrap the rest of the page in another container to center all the content. -->
+    
+      <div class="container marketing">
+    
+        <!-- Three columns of text below the carousel -->
+        <div class="row">
+          <div class="col-lg-4">
+            <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="onee.webp" role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-color)"/></img>
+            <h2 class="fw-normal">Koyoharu Gotouge</h2>
+            <p>Osamu Tezuka was a Japanese manga artist, cartoonist and animator. Born in Osaka Prefecture, and "the God of Manga".</p>
+            <p><a class="btn btn-secondary" href="#">View details &raquo;</a></p>
+          </div><!-- /.col-lg-4 -->
+          <div class="col-lg-4">
+            <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="two.webp" role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-color)"/></img>
+            <h2 class="fw-normal">Nobuhiro Watsuki</h2>
+            <p>Makoto Yukimura is a Japanese manga artist best known for his manga Planetes and Vinland Saga.</p>
+            <p><a class="btn btn-secondary" href="#">View details &raquo;</a></p>
+          </div><!-- /.col-lg-4 -->
+          <div class="col-lg-4">
+            <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="three.webp" role="img" aria-label="Placeholder" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-color)"/></img>
+            <h2 class="fw-normal">Rumiko Takahashi</h2>
+            <p>Kazue Kato is a Japanese manga artist. She debuted in 2000 with a one-shot in Akamaru Jump before publishing a full series in Monthly Shōnen Sirius.</p>
+            <p><a class="btn btn-secondary" href="#">View details &raquo;</a></p>
+          </div><!-- /.col-lg-4 -->
+        </div><!-- /.row -->
+    
+    
+        <!-- START THE FEATURETTES -->
+    
+        <hr class="featurette-divider">
+    
+        <div class="row featurette">
+          <div class="col-md-7">
+            <h2 class="featurette-heading fw-normal lh-1">Master Villainess The Invincible!<span class="text-body-secondary">Features A Power Female Lead .</span></h2>
+            <p class="lead">Master Villainess the Invincible! starts like most typical villainess manhwa does, with a modern heroine who wakes to find herself reincarnated into a new life. Yeoju is a struggling author who becomes a fearsome villainess from a best-selling novel in her second life. </p>
+          </div>
+          <div class="col-md-5">
+            <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" src="50lon0enknt71.webp" role="img" aria-label="Placeholder: 500x500" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-bg)"/><text x="50%" y="50%" fill="var(--bs-secondary-color)" dy=".3em"></text></img>
+          </div>
+        </div>
+    
+        <hr class="featurette-divider">
+    
+        <div class="row featurette">
+          <div class="col-md-7 order-md-2">
+            <h2 class="featurette-heading fw-normal lh-1">The Villainess's Stationery Shop <span class="text-body-secondary">Stars A Villainess Who Defies Fate & Chases Her Dreams.</span></h2>
+            <p class="lead">In The Villainess' Stationery Shop, a modern-day girl wakes to find herself in the body of Meldenique Babelloa, the jealous villainess of a romance novel. Though in the original story, Meldenique suffers a tragic death, she's determined to avoid this horrible fate. Thus, she abandons her old life and sets out to start a small stationery shop. </p>
+          </div>
+          <div class="col-md-5 order-md-1">
+            <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" src="El_VlnqU4AEOcM2.jpg" role="img" aria-label="Placeholder: 500x500" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="var(--bs-secondary-bg)"/><text x="50%" y="50%" fill="var(--bs-secondary-color)" dy=".3em"></text></img>
+          </div>
+        </div>
+    
+        <hr class="featurette-divider">
+    
+        <div class="row featurette">
+          <div class="col-md-7">
+            <h2 class="featurette-heading fw-normal lh-1">How To Win My Husband Over <span class="text-body-secondary">Is A Heartwarming Romance Story</span></h2>
+            <p class="lead">How to Win My Husband Over puts a twist on romance tropes. After a horrific plane crash brings her first life to an end, a young woman wakes to find herself reincarnated into the body of Rudbeckia de Borgia, a minor villain from a historical novel who's destined to die by the end of the story. Refusing to die once again, Rudbeckia does whatever it takes to change her fate — including getting married. </p>
+          </div>
+          <div class="col-md-5">
+            <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" src="FecvZ4FaAAUh5aq.jpg" aria-label="Placeholder: 500x500" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="va0r(--bs-secondary-bg)"/><text x="50%" y="50%" fill="var(--bs-secondary-color)" dy=".3em"></text></img>
+          </div>
+        </div>
+        <div class="container px-4 py-5" id="featured-3">
+            <h2 class="pb-2 border-bottom">How To Use Tools</h2>
+            <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+              <div class="feature col">
+                <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+                  <img class="bi" width="50em" height="50em"  src="Screenshot 2024-06-05 at 13-10-54 Features · Bootstrap v5.3.png"></img>
+                </div>
+                <h3 class="fs-2 text-body-emphasis">Translation</h3>
+                <p>Translate helps us to change languages to the one you can read and understand. click on the Translation icon to translate your favorite manga now! to enjoy your experience</p>
+                <a href="#" class="icon-link">
+                  Read More
+                  <svg class="bi"><use xlink:href="#chevron-right"></use></svg>
+                </a>
+              </div>
+              <div class="feature col">
+                <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+                  <img class="bi" width="50em" height="50em" src="Screenshot 2024-06-05 at 13-11-10 Features · Bootstrap v5.3.png"></img>
+                </div>
+                <h3 class="fs-2 text-body-emphasis">Fix</h3>
+                <p>If you encounter any blank textbox or an issue when reading manga on our site;click on the button to FIX the issue.If it does not work, send a report in the feedback </p>
+                <a href="#" class="icon-link">
+                  Read More
+                  <svg class="bi"><use xlink:href="#chevron-right"></use></svg>
+                </a>
+              </div>
+              <div class="feature col">
+                <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+                  <img class="bi" width="50em" height="50em" src="Screenshot 2024-06-05 at 13-11-21 Features · Bootstrap v5.3.png"></img>
+                </div>
+                <h3 class="fs-2 text-body-emphasis">Bookmarks</h3>
+                <p>A bookmark will allow you quick access to that page instead of having to browse to it or search for it. clicking the bookmark will direct you to our page immediately</p>
+                <a href="#" class="icon-link">
+                 Read More
+                  <svg class="bi"><use xlink:href="#chevron-right"></use></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+    
+        <hr class="featurette-divider">
+        
+        <div class="container" style="margin-left:130px;">
+            <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 ">
+              <div style="width: 50px;" class="col mb-3">
+                <a href="/" class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none">
+                  <img style="border-radius: 16px;" class="bi me-2" width="40" src="bleach-anime-manga-wallpaper-preview.jpg" height="32"></img>
+                </a>
+                <p class="text-body-secondary">© 2024</p>
+              </div>
+          
+              <div class="col mb-3">
+          
+              </div>
+              
+          
+              <div class="col mb-3">
+                <h5>GENRES</h5>
+                <ul class="nav flex-column">
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Action </a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Adaptation</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Adult</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Adventure</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Comedy</a></li>
+                </ul>
+              </div>
+          
+              <div class="col mb-3">
+                <h5>Newest</h5>
+                <ul class="nav flex-column">
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Fake Wife</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Virus King</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Human Mask</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Rental Hero</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Fragrant Magician</a></li>
+                </ul>
+              </div>
+          
+              <div class="col mb-3">
+                <h5>Top View</h5>
+                <ul class="nav flex-column">
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Jinx</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Open Board</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Talented baby squirrel</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Nerd Project</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Nerd Project</a></li>
+                </ul>
+              </div>
+
+
+
+        
+    <script src="bootstrap-5.3.3-examples\assets\dist\js\bootstrap.bundle.min.js"></script>
+</body>
+</html>

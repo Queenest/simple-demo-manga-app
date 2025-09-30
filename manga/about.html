@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <script src="bootstrap-5.3.3-examples\assets\js\color-modes.js"> </script>
+    <style>
+        .bd-placeholder-img {
+          font-size: 1.125rem;
+          text-anchor: middle;
+          -webkit-user-select: none;
+          -moz-user-select: none;
+          user-select: none;
+        }
+  
+        @media (min-width: 768px) {
+          .bd-placeholder-img-lg {
+            font-size: 3.5rem;
+          }
+        }
+  
+        .b-example-divider {
+          width: 100%;
+          height: 3rem;
+          background-color: rgba(0, 0, 0, .1);
+          border: solid rgba(0, 0, 0, .15);
+          border-width: 1px 0;
+          box-shadow: inset 0 .5em 1.5em rgba(0, 0, 0, .1), inset 0 .125em .5em rgba(0, 0, 0, .15);
+        }
+  
+        .b-example-vr {
+          flex-shrink: 0;
+          width: 1.5rem;
+          height: 100vh;
+        }
+  
+        .bi {
+          vertical-align: -.125em;
+          fill: currentColor;
+        }
+  
+        .nav-scroller {
+          position: relative;
+          z-index: 2;
+          height: 2.75rem;
+          overflow-y: hidden;
+        }
+  
+        .nav-scroller .nav {
+          display: flex;
+          flex-wrap: nowrap;
+          padding-bottom: 1rem;
+          margin-top: -1px;
+          overflow-x: auto;
+          text-align: center;
+          white-space: nowrap;
+          -webkit-overflow-scrolling: touch;
+        }
+  
+        .btn-bd-primary {
+          --bd-violet-bg: #712cf9;
+          --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+  
+          --bs-btn-font-weight: 600;
+          --bs-btn-color: var(--bs-white);
+          --bs-btn-bg: var(--bd-violet-bg);
+          --bs-btn-border-color: var(--bd-violet-bg);
+          --bs-btn-hover-color: var(--bs-white);
+          --bs-btn-hover-bg: #6528e0;
+          --bs-btn-hover-border-color: #6528e0;
+          --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+          --bs-btn-active-color: var(--bs-btn-hover-color);
+          --bs-btn-active-bg: #5a23c8;
+          --bs-btn-active-border-color: #5a23c8;
+        }
+  
+        .bd-mode-toggle {
+          z-index: 1500;
+        }
+  
+        .bd-mode-toggle .dropdown-menu .active .bi {
+          display: block !important;
+        }
+      </style>
+      <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/carousel/">
+  
+
+    <link rel="stylesheet" href="bootstrap-5.3.3-examples\assets\dist\css\bootstrap.min.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+</head>
+<body style="
+background: linear-gradient(to bottom, #000000 0%, #990000 100%);">
+    <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+        <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+          <svg class="bi me-2" width="40" height="32"><use xlink:href="#bootstrap"></use></svg>
+          <span  style="
+            
+ 
+            
+          font-family: Arial, Helvetica, sans-serif; 
+          background: linear-gradient(to right, #f32170, 
+                  #ffc508, #285046, #eedd44); 
+          -webkit-text-fill-color: transparent; 
+          -webkit-background-clip: text; " class="fs-4">MangaFreak</span>
+        </a>
+  
+        <ul class="nav nav-pills">
+          <li class="nav-item"><a href="web.html" class="nav-link active" style="background-color: rgba(0, 0, 0,0.01) ; border: none; color: #d81b15; text-shadow: 1px 1px 2px rgb(73, 69, 69);" >Home</a></li>
+          <li class="nav-item"><a style=" background-color: #990000; color: white;" href="about.html" class="nav-link" aria-current="page">About</a></li>
+          <li class="nav-item"><a style="color: #d81b15; text-shadow: 1px 1px 2px rgb(73, 69, 69);" href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-item"><a  style="color: #d81b15; text-shadow: 1px 1px 2px rgb(73, 69, 69);" href="signin.html" class="nav-link">Sign in</a></li>
+         
+        </ul>
+      </header>
+      <main>
+        <div class="container px-4 py-5" id="custom-cards">
+            <h2 class="pb-2 border-bottom">Get cards</h2>
+        
+            <div class="row row-cols-1 row-cols-lg-3 align-items-stretch g-4 py-5">
+              <div class="col">
+                <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg" style="background-image: url('avetetsuya-studios-anime-style-amon.jpg'); background-size: 340px;">
+                  <div class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1">
+                    <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold" style="text-shadow: 2px 2px 2px rgb(37, 32, 2); font-size: 40px; ">Standard! unlock to customize your character</h3>
+                    <ul class="d-flex list-unstyled mt-auto">
+                      <li class="me-auto">
+                        <img src="bleach-anime-manga-wallpaper-preview.jpg" alt="Bootstrap" width="32" height="32" class="rounded-circle border border-white">
+                      </li>
+                      <li   class="d-flex align-items-center me-3">
+                        
+                        <ion-icon style="color: black;" name="location"></ion-icon>
+                        
+                        <small style="text-shadow: 2px 2px 2px black;">Earth</small>
+                      </li>
+                      <li class="d-flex align-items-center">
+                        <img class="bi me-2" width="15em" height="15em" src="Screenshot 2024-06-05 at 15-14-19 Features · Bootstrap v5.3.png"></img>
+                        <small style="text-shadow: 2px 2px 2px black;">3d</small>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+        
+              <div class="col">
+                <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg" style="background-image: url('72001bf5a415a8bb598fd7b019e0ea79.jpg'); background-size: 350px;">
+                  <div class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1">
+                    <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold" style="text-shadow: 2px 2px 2px rgb(192, 140, 148);">Premium! unlock to obtain 5 unreleased chapters</h3>
+                    <ul class="d-flex list-unstyled mt-auto">
+                      <li class="me-auto">
+                        <img src="bleach-anime-manga-wallpaper-preview.jpg" alt="Bootstrap" width="32" height="32" class="rounded-circle border border-white">
+                      </li>
+                      <li class="d-flex align-items-center me-3">
+                        <ion-icon style="color: black;" name="location"></ion-icon>
+                        <small style="text-shadow: 2px 2px 2px black;">Pakistan</small>
+                      </li>
+                      <li class="d-flex align-items-center">
+                        <img class="bi me-2" width="15em" height="15em" src="Screenshot 2024-06-05 at 15-14-19 Features · Bootstrap v5.3.png"></img>
+                        <small style="text-shadow: 2px 2px 2px black;">4d</small>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+        
+              <div class="col">
+                <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg" style="background-image: url('./80637bfbf112f0f31a41241708576368.jpg'); background-size: 350px;">
+                  <div class="d-flex flex-column h-100 p-5 pb-3 text-shadow-1">
+                    <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold" style="text-shadow: 2px 2px 2px rgb(49, 2, 2);">Legendary! unlock to get one month free subscription</h3>
+                    <ul class="d-flex list-unstyled mt-auto">
+                      <li class="me-auto">
+                        <img src="bleach-anime-manga-wallpaper-preview.jpg" alt="Bootstrap" width="32" height="32" class="rounded-circle border border-white">
+                      </li>
+                      <li class="d-flex align-items-center me-3">
+                        <ion-icon style="color: black;" name="location"></ion-icon>
+                        <small style="text-shadow: 2px 2px 2px black;">California</small>
+                      </li>
+                      <li class="d-flex align-items-center">
+                        <img class="bi me-2" width="15em" height="15em" src="Screenshot 2024-06-05 at 15-14-19 Features · Bootstrap v5.3.png"></img>
+                        <small style="text-shadow: 2px 2px 2px black;">5d</small>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="container my-5">
+            <div class="position-relative p-5 text-center text-muted bg-body border border-dashed rounded-5">
+              <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script><lottie-player src="https://lottie.host/1d9a7b53-74db-42d9-9ed2-79e555f7d7db/yyk6Nzns5P.json" background="transparent" speed="1" style="width: 800px; margin-left: 130px; height: 800px"  loop autoplay direction="1" mode="normal"></lottie-player>
+              <button type="button" class="position-absolute top-0 end-0 p-3 m-3 btn-close bg-secondary bg-opacity-10 rounded-pill" aria-label="Close"></button>
+              <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+              <lottie-player src="https://lottie.host/03f802da-1e2c-47f6-baee-3585683bcb4c/vcTzDhnBtn.json" background="##FFFFFF" speed="1" style="width: 100px; height: 300px; margin-top: 305px; margin-left: 570px;" loop autoplay direction="1" mode="normal"></lottie-player>
+            <div style="margin-top: -745px;">
+              <h1 class="text-body-emphasis">How to get cards!</h1>
+              <p class="col-lg-6 mx-auto mb-4">
+                Q1. What are cards?
+                <br>
+
+               Memory fragments that you encounter in the dreamscapes of various comics will follow you back and manifest as cards. Cards come in three rarities: Standard,Premium and Legendary  .
+               <br><br>
+               Q2. How are cards obtained?
+               <br>
+
+               While you read, you’ll receive a treasure chest at the end of every chapter. You can open the treasure chest to find a random card inside! Note that you can only receive one treasure chest from any given chapter—no double-dipping!
+               <br><br>
+               Q3. Where can I see the cards I’ve obtained?
+               <br>
+
+               Go to [Me]->[Collection Book]. There, you’ll be able to see your collection log and all the cards you’ve collected~
+               <br><br>
+
+               Q4. How can I obtain even more cards?
+               <br>
+
+               Share a closed beta activation code with your friends. Once an invitee uses the code, the person who invited them will get a new card~
+              Keep a close eye on everything that gets posted to the Bulletin Board. You may find surprises there!
+              </p>
+              <button style="height: 70px;background: linear-gradient(to bottom, #c46914 0%, #99a3ff 100%);padding-right: 80px; width: 280px; border: none;box-shadow: 2px 2px 2px rgb(14, 13, 13);" class="btn btn-primary px-5 mb-5" type="button">
+                Start Reading Now!
+              </button>
+            </div>
+            </div>
+          </div>   
+
+      </main>
+      <footer>
+        <hr class="featurette-divider">
+       
+        <div class="container">
+            <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top">
+              <div class="col mb-3">
+                <a href="/" class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none">
+                  <img style="border-radius: 16px;" class="bi me-2" width="40" src="bleach-anime-manga-wallpaper-preview.jpg" height="32"></img>
+                </a>
+                <p class="text-body-secondary">© 2024</p>
+              </div>
+          
+              <div class="col mb-3">
+          
+              </div>
+          
+              <div class="col mb-3">
+                <h5>GENRES</h5>
+                <ul class="nav flex-column">
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Action </a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Adaptation</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Adult</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Adventure</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Comedy</a></li>
+                </ul>
+              </div>
+          
+              <div class="col mb-3">
+                <h5>Newest</h5>
+                <ul class="nav flex-column">
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Fake Wife</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Virus King</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Human Mask</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Rental Hero</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Fragrant Magician</a></li>
+                </ul>
+              </div>
+          
+              <div class="col mb-3">
+                <h5>Top View</h5>
+                <ul class="nav flex-column">
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Jinx</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Open Board</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Talented baby squirrel</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Nerd Project</a></li>
+                  <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Nerd Project</a></li>
+                </ul>
+              </div>
+         </footer>
+          </div>
+
+
+
+        
+    <script src="bootstrap-5.3.3-examples\assets\dist\js\bootstrap.bundle.min.js"></script>
+     
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>   
+</body>
+</html>
